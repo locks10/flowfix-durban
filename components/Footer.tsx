@@ -58,12 +58,21 @@ export function Footer() {
         </div>
 
         <div className="hairline my-8" />
-        <div className="flex flex-col justify-between gap-4 pb-20 font-mono text-[10px] tracking-[0.16em] text-steel uppercase sm:flex-row sm:pr-48 sm:pb-0">
+        <div className="flex flex-col justify-between gap-4 font-mono text-[10px] tracking-[0.16em] text-steel uppercase sm:flex-row sm:pr-48">
           <p>© {new Date().getFullYear()} {SITE.name}. All rights reserved.</p>
           <p className="flex gap-5">
             <span>{SITE.address.suburb} · {SITE.address.city} · KZN</span>
             <Link href="/admin" className="hover:text-silver">Staff</Link>
           </p>
+        </div>
+
+        <div id="terms-of-use" className="mt-8 space-y-1.5 border-t border-line pt-6 pb-20 text-[11px] leading-relaxed text-steel sm:pr-48 sm:pb-0">
+          <p className="font-semibold uppercase tracking-[0.12em] text-titanium/70">Terms of Use</p>
+          <p>The design, text, images and code on this site are the property of Ivan Lockem, unless stated otherwise, and are protected by copyright.</p>
+          <p>You&apos;re welcome to view and share links to this site. Please don&apos;t copy, reproduce or reuse any part of it without written permission.</p>
+          <p>Content that belongs to a client, such as their logo, photos and business details, remains theirs.</p>
+          <p>This site is provided as is. These terms are governed by the laws of South Africa.</p>
+          <p>Questions or permission requests: <a href="mailto:lockemivan@gmail.com" className="underline hover:text-white">lockemivan@gmail.com</a></p>
         </div>
       </div>
     </footer>
